@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Termos de Uso e Política de Privacidade — Bíblia Sagrada Digital (com.cloudforge.biblia)</title>
+  <meta name="description" content="Documento oficial de Política de Privacidade, Termos de Uso, Licenciamento e Isenção de Responsabilidade do aplicativo Bíblia Sagrada Digital desenvolvido por CloudForge Dev.">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #1e3a8a;
+      --primary-light: #3b82f6;
+      --accent-gold: #b45309;
+      --gold-light: #fef3c7;
+      --gold-border: #fcd34d;
+      --ink: #0f172a;
+      --slate: #334155;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --success: #059669;
+      --success-light: #ecfdf5;
+      --warning: #d97706;
+      --radius: 12px;
+      --shadow-sm: 0 1px 3px rgba(15,23,42,.06);
+      --shadow: 0 4px 20px rgba(15,23,42,.06);
+      --shadow-lg: 0 10px 30px rgba(15,23,42,.1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--slate);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* ── HEADER ── */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1100px; margin: 0 auto;
+      padding: 12px 24px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+
+    .brand-group {
+      display: flex; align-items: center; gap: 14px;
+      text-decoration: none;
+    }
+
+    .brand-title {
+      font-weight: 800; font-size: 1.15rem; color: var(--ink);
+      letter-spacing: -0.5px;
+    }
+
+    .brand-title span { color: var(--primary-light); }
+
+    .brand-badge {
+      font-size: 0.75rem; font-weight: 700;
+      background: #eff6ff; color: var(--primary);
+      padding: 3px 10px; border-radius: 999px;
+      border: 1px solid #bfdbfe;
+    }
+
+    .header-actions {
+      display: flex; align-items: center; gap: 12px;
+    }
+
+    .btn-action {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 16px; border-radius: 8px;
+      font-size: 0.85rem; font-weight: 600;
+      text-decoration: none; cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-outline {
+      background: transparent; color: var(--slate);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover { background: #f1f5f9; color: var(--ink); }
+
+    .btn-print {
+      background: var(--primary); color: #fff;
+      border: 1px solid transparent;
+    }
+
+    .btn-print:hover { background: #1d4ed8; }
+
+    /* ── CONTAINER ── */
+    .container {
+      max-width: 1100px; margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    /* ── HERO BANNER ── */
+    .hero-box {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 36px 32px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-box::after {
+      content: '';
+      position: absolute; right: -50px; bottom: -50px;
+      width: 250px; height: 250px;
+      background: radial-gradient(circle, rgba(59,130,246,0.18) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 4px 12px; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 600;
+      color: #93c5fd; margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800; line-height: 1.25;
+      color: #ffffff; margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-desc {
+      font-size: 1rem; color: #cbd5e1;
+      max-width: 780px; margin-bottom: 24px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .meta-item { display: flex; flex-direction: column; }
+    .meta-label { font-size: 0.75rem; text-transform: uppercase; color: #94a3b8; font-weight: 700; letter-spacing: 0.5px; }
+    .meta-value { font-size: 0.95rem; color: #f8fafc; font-weight: 600; margin-top: 2px; }
+
+    /* ── QUICK NAVIGATION TABS ── */
+    .tabs-nav {
+      display: flex; gap: 8px;
+      background: #e2e8f0;
+      padding: 6px; border-radius: 12px;
+      margin-bottom: 32px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+
+    .tab-btn {
+      flex: 1; min-width: 160px;
+      padding: 10px 18px;
+      background: transparent; border: none;
+      border-radius: 8px;
+      font-family: inherit; font-size: 0.9rem; font-weight: 600;
+      color: var(--slate); cursor: pointer;
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      transition: all 0.2s;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+
+    .tab-btn:hover { color: var(--ink); background: rgba(255,255,255,0.6); }
+
+    .tab-btn.active {
+      background: #ffffff; color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ── CARDS & CONTENT ── */
+    .legal-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      padding: 32px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-header {
+      display: flex; align-items: flex-start; gap: 14px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid #f1f5f9;
+    }
+
+    .section-icon {
+      width: 42px; height: 42px;
+      border-radius: 10px;
+      background: #eff6ff; color: var(--primary);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.25rem; flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 1.35rem; font-weight: 800;
+      color: var(--ink); line-height: 1.3;
+    }
+
+    .section-subtitle {
+      font-size: 0.85rem; color: var(--muted);
+      margin-top: 2px;
+    }
+
+    h3 {
+      font-size: 1.05rem; font-weight: 700;
+      color: var(--ink); margin: 20px 0 8px;
+    }
+
+    p { margin-bottom: 14px; text-align: justify; }
+
+    ul, ol {
+      margin: 10px 0 18px 24px;
+    }
+
+    li { margin-bottom: 8px; }
+
+    /* ── CALLOUT BOXES ── */
+    .callout {
+      padding: 16px 20px;
+      border-radius: 10px;
+      margin: 18px 0;
+      font-size: 0.92rem;
+    }
+
+    .callout-shield {
+      background: #fffbeb;
+      border: 1px solid var(--gold-border);
+      border-left: 5px solid var(--accent-gold);
+      color: #78350f;
+    }
+
+    .callout-shield strong { color: #92400e; }
+
+    .callout-success {
+      background: var(--success-light);
+      border: 1px solid #a7f3d0;
+      border-left: 5px solid var(--success);
+      color: #065f46;
+    }
+
+    .callout-info {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-left: 5px solid var(--primary-light);
+      color: #1e40af;
+    }
+
+    /* ── TABLES ── */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 18px 0;
+    }
+
+    table {
+      width: 100%; border-collapse: collapse;
+      font-size: 0.88rem; text-align: left;
+    }
+
+    th {
+      background: #f1f5f9; color: var(--ink);
+      font-weight: 700; padding: 12px 14px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:hover td { background: #f8fafc; }
+
+    .badge-pill {
+      display: inline-block;
+      padding: 2px 8px; border-radius: 999px;
+      font-size: 0.75rem; font-weight: 700;
+    }
+
+    .badge-blue { background: #dbeafe; color: #1e40af; }
+    .badge-green { background: #d1fae5; color: #065f46; }
+    .badge-amber { background: #fef3c7; color: #92400e; }
+
+    /* ── DPO / CONTACT CARD ── */
+    .contact-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 24px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      padding: 40px 24px;
+      text-align: center;
+      font-size: 0.85rem; color: var(--muted);
+    }
+
+    .footer-brand {
+      font-weight: 800; font-size: 1.1rem; color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    @media print {
+      header, .tabs-nav, .btn-action, footer { display: none !important; }
+      body { background: #fff; color: #000; font-size: 12pt; }
+      .container { max-width: 100%; padding: 0; }
+      .legal-card { border: none; box-shadow: none; padding: 0; margin-bottom: 30px; }
+      .hero-box { background: #fff; color: #000; border: 1px solid #000; box-shadow: none; padding: 16px; }
+      .hero-title, .meta-value { color: #000; }
+      .hero-desc, .meta-label { color: #333; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <a href="https://cloudforgedev.com.br" class="brand-group" title="Voltar ao site principal">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="135" height="34" aria-label="CloudForge Dev">
+          <defs>
+            <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#06b6d4"/>
+              <stop offset="100%" style="stop-color:#0ea5e9"/>
+            </linearGradient>
+          </defs>
+          <g transform="translate(2,1)">
+            <polygon points="22,2 39,11.5 39,32.5 22,42 5,32.5 5,11.5" fill="url(#hg)"/>
+            <ellipse cx="22" cy="28" rx="10" ry="6.5" fill="white" opacity="0.95"/>
+            <ellipse cx="17" cy="26.5" rx="6.5" ry="6" fill="white" opacity="0.95"/>
+            <ellipse cx="27" cy="25.5" rx="7.5" ry="6.5" fill="white" opacity="0.95"/>
+            <polygon points="22,30 18.5,24.5 21,24.5 21,18 23,18 23,24.5 25.5,24.5" fill="#0891b2" opacity="0.9"/>
+          </g>
+          <text x="50" y="22" font-family="'Plus Jakarta Sans','Segoe UI',Arial,sans-serif" font-size="15" font-weight="800" fill="#0f172a" letter-spacing="-0.3">Cloud<tspan fill="#0ea5e9">Forge</tspan></text>
+          <text x="51" y="37" font-family="'Plus Jakarta Sans','Segoe UI',Arial,sans-serif" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="2.8">DEV</text>
+        </svg>
+        <span class="brand-badge">Portal Legal</span>
+      </a>
+
+      <div class="header-actions">
+        <a href="https://cloudforgedev.com.br" class="btn-action btn-outline">← Site Principal</a>
+        <button onclick="window.print()" class="btn-action btn-print">🖨️ Imprimir / Salvar PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- HERO BOX -->
+    <div class="hero-box">
+      <div class="hero-tag">
+        <span>🛡️ Documento Jurídico Oficial • Vigência 2026</span>
+      </div>
+      <h1 class="hero-title">Política de Privacidade, Termos de Uso e Isenção de Responsabilidade</h1>
+      <p class="hero-desc">
+        Este documento consolida os termos legais, políticas de privacidade de dados, licenciamento de direitos autorais e blindagem jurídica aplicáveis ao aplicativo móvel <strong>Bíblia Sagrada Digital</strong>.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Aplicativo Oficial</span>
+          <span class="meta-value">Bíblia Sagrada Digital</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">ID do Pacote (Package Name)</span>
+          <span class="meta-value">com.cloudforge.biblia</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Desenvolvedor Responsável</span>
+          <span class="meta-value">CloudForge Dev (Glaycon Oliveira)</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Última Revisão</span>
+          <span class="meta-value">Novembro de 2026 (LGPD / GDPR / Google Play)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABS DE NAVEGAÇÃO -->
+    <nav class="tabs-nav">
+      <a href="#geral" class="tab-btn active">📑 Visão Geral</a>
+      <a href="#privacidade" class="tab-btn">🛡️ Política de Privacidade</a>
+      <a href="#termos" class="tab-btn">📜 Termos de Uso</a>
+      <a href="#direitos" class="tab-btn">⚖️ Textos Bíblicos & Autoria</a>
+      <a href="#blindagem" class="tab-btn">🛡️ Blindagem & Isenção</a>
+      <a href="#contato" class="tab-btn">✉️ Contato & DPO</a>
+    </nav>
+
+    <!-- ── SEÇÃO: VISÃO GERAL ── -->
+    <section id="geral" class="legal-card">
+      <div class="section-header">
+        <div class="section-icon">📜</div>
+        <div>
+          <h2 class="section-title">1. Declaração Preliminar e Conformidade</h2>
+          <div class="section-subtitle">Normas de governança digital, compliance e escopo da aplicação</div>
+        </div>
+      </div>
+
+      <p>
+        O presente instrumento rege os direitos, obrigações, limitações de responsabilidade e critérios de privacidade estabelecidos entre a <strong>CloudForge Dev</strong> (inscrita sob atuação profissional e técnica sediada em Betim, Minas Gerais, Brasil, doravante denominada simplesmente "Desenvolvedora" ou "CloudForge") e qualquer pessoa física ou jurídica que venha a instalar, acessar ou utilizar o aplicativo móvel <strong>Bíblia Sagrada Digital</strong> (Package ID: <code>com.cloudforge.biblia</code>, doravante denominado "Aplicativo" ou "App").
+      </p>
+
+      <div class="callout callout-success">
+        <strong>✓ Compromisso com a Privacidade por Padrão (Privacy by Design):</strong> O Aplicativo foi concebido sob a premissa fundamental da independência de rede (arquitetura <em>100% Offline-First</em>). Não exigimos criação de contas de usuário, login social, preenchimento de cadastros, nem coletamos dados pessoais sensíveis (como nome, CPF, número de telefone, contatos da agenda, arquivos de mídia ou localização por GPS).
+      </div>
+
+      <p>
+        A utilização do Aplicativo implica na aceitação plena, irrevogável e sem reservas de todas as cláusulas e condições deste documento. Caso o usuário não concorde com qualquer disposição aqui expressa, deverá abster-se imediatamente de utilizar e desinstalar o Aplicativo de seu dispositivo.
+      </p>
+    </section>
+
+    <!-- ── SEÇÃO: POLÍTICA DE PRIVACIDADE ── -->
+    <section id="privacidade" class="legal-card">
+      <div class="section-header">
+        <div class="section-icon">🛡️</div>
+        <div>
+          <h2 class="section-title">2. Política de Privacidade e Proteção de Dados (LGPD & GDPR)</h2>
+          <div class="section-subtitle">Conformidade com a Lei Federal nº 13.709/2018 (Brasil) e Regulamento Geral da UE 2016/679</div>
+        </div>
+      </div>
+
+      <h3>2.1. Princípio da Minimização e Armazenamento Local</h3>
+      <p>
+        Em estrita observância ao princípio da necessidade e minimização insculpido no Artigo 6º, inciso III da LGPD, a CloudForge declara expressamente que:
+      </p>
+      <ul>
+        <li><strong>Inexistência de Cadastro:</strong> O App não possui tela de login, não armazena senhas e não cria perfis vinculados à identidade civil do usuário.</li>
+        <li><strong>Isolamento dos Dados Devocionais:</strong> Versículos marcados como favoritos, destaques em cores, anotações de estudo, planos de leitura bíblica, histórico de capítulos lidos e preferências visuais (tamanho de fonte, espaçamento entre linhas e modos Claro/Escuro/Sépia) são processados e armazenados <strong>exclusivamente na memória local (sandbox interna) do dispositivo do usuário</strong> através das interfaces locais de persistência do sistema Android (<em>SharedPreferences / Arquivos Locais</em>).</li>
+        <li><strong>Zero Acesso Remoto:</strong> Em momento algum a CloudForge Dev transfere, copia, sincroniza ou tem acesso aos dados devocionais, notas espirituais ou preferências guardadas no smartphone do usuário.</li>
+      </ul>
+
+      <h3>2.2. Serviços de Terceiros e Dados Técnicos de Telemetria</h3>
+      <p>
+        Para viabilizar a distribuição gratuita, manutenção do código, segurança de infraestrutura e sustentabilidade operacional do projeto, o Aplicativo integra exclusivamente bibliotecas de código aberto e serviços oficiais de tecnologia fornecidos pela Google:
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Parceiro / Serviço</th>
+              <th>Finalidade</th>
+              <th>Dados Técnicos Processados</th>
+              <th>Política Oficial</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google AdMob</strong><br><span class="badge-pill badge-blue">Google LLC / Google Ireland</span></td>
+              <td>Exibição de anúncios de apoio e patrocínio para gratuidade contínua do ministério.</td>
+              <td>Identificador de Publicidade do Google (GAID / Advertising ID), endereço IP aproximado (nível país/região para idioma do anúncio), métricas anônimas de visualização e cliques.</td>
+              <td><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Ads Privacy</a></td>
+            </tr>
+            <tr>
+              <td><strong>Firebase Cloud Messaging (FCM)</strong><br><span class="badge-pill badge-green">Google LLC</span></td>
+              <td>Envio de notificações com o Versículo do Dia e reflexões devocionais diárias.</td>
+              <td>Token técnico anônimo de registro da instalação (FCM Token). Não vinculado a dados de identidade do usuário.</td>
+              <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></td>
+            </tr>
+            <tr>
+              <td><strong>Text-to-Speech (TTS Engine)</strong><br><span class="badge-pill badge-amber">Nativo do Sistema Android</span></td>
+              <td>Leitura em voz alta dos capítulos bíblicos solicitados pelo usuário.</td>
+              <td>Processado localmente pelo motor de síntese de voz nativo do dispositivo (ex.: Google TTS, Samsung TTS). O app <strong>não grava</strong> a voz do usuário e <strong>não utiliza microfone</strong>.</td>
+              <td>Políticas do fabricante do SO / Google TTS</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2.3. Permissões Solicitadas no Android</h3>
+      <p>
+        Todas as permissões declaradas no arquivo de manifesto do aplicativo (<code>AndroidManifest.xml</code>) limitam-se ao estritamente necessário para o correto funcionamento das rotinas:
+      </p>
+      <ul>
+        <li><code>android.permission.INTERNET</code>: Permite carregar anúncios fornecidos pela Google AdMob e receber mensagens devocionais do Firebase.</li>
+        <li><code>android.permission.ACCESS_NETWORK_STATE</code>: Permite ao aplicativo verificar se o aparelho possui conexão antes de realizar chamadas de rede aos serviços da Google.</li>
+        <li><code>android.permission.POST_NOTIFICATIONS</code>: (Android 13 ou superior) Permite a exibição opcional de lembretes diários de leitura bíblica. O usuário pode revogar esta permissão a qualquer momento.</li>
+        <li><code>android.permission.WAKE_LOCK</code>: Impede que o sistema suspenda o processamento de áudio da síntese de voz (TTS) quando a tela do aparelho se apagar durante a leitura contínua de um capítulo.</li>
+        <li><code>com.google.android.gms.permission.AD_ID</code>: Permissão técnica obrigatória para funcionamento da biblioteca Google Mobile Ads em dispositivos Android modernos.</li>
+      </ul>
+
+      <h3>2.4. Proteção de Menores e Classificação Indicativa (COPPA / Google Family)</h3>
+      <p>
+        O Aplicativo ostenta classificação indicativa <strong>Livre para todas as idades (Classificação Livre / Everyone)</strong>. O App não veicula conteúdo inadequado para crianças, não contém chats ou salas públicas de conversa entre usuários estranhos e não coleta intencionalmente dados de menores de idade, atendendo integralmente aos preceitos da <em>Children's Online Privacy Protection Act (COPPA)</em> e às Diretrizes para Famílias da Google Play Store.
+      </p>
+
+      <h3>2.5. Exercício dos Direitos do Titular de Dados (Art. 18 da LGPD)</h3>
+      <p>
+        Como a Desenvolvedora não custodia dados pessoais do usuário em servidores próprios, o titular exerce plena e instantânea soberania sobre seus dados:
+      </p>
+      <ol>
+        <li><strong>Eliminação Total de Dados:</strong> O usuário pode apagar 100% de seus versículos salvos, anotações e progresso a qualquer momento acessando <em>Configurações do Android &gt; Aplicativos &gt; Bíblia Sagrada &gt; Armazenamento &gt; Limpar Dados</em> ou simplesmente desinstalando o App.</li>
+        <li><strong>Controle de Anúncios Personalizados:</strong> O usuário pode redefinir seu ID de publicidade ou desativar anúncios personalizados acessando <em>Configurações do Android &gt; Google &gt; Anúncios</em>.</li>
+        <li><strong>Gerenciamento de Notificações:</strong> O recebimento de lembretes devocionais pode ser ativado ou desativado com um único toque na tela de Configurações interna do App.</li>
+        <li><strong>Canal Formal de Exclusão e Revogação:</strong> Para solicitar a revogação de tokens, desvinculação de identificadores ou exclusão de registros de qualquer serviço, utilize nosso <a href="../exclusao-dados/" style="color: var(--primary); font-weight: 700;">Formulário Oficial de Exclusão de Dados</a>.</li>
+      </ol>
+    </section>
+
+    <!-- ── SEÇÃO: TERMOS DE USO ── -->
+    <section id="termos" class="legal-card">
+      <div class="section-header">
+        <div class="section-icon">📜</div>
+        <div>
+          <h2 class="section-title">3. Termos de Uso e Licença de Software</h2>
+          <div class="section-subtitle">Condições de concessão de licença, uso aceitável e conduta do usuário</div>
+        </div>
+      </div>
+
+      <h3>3.1. Concessão de Licença de Uso</h3>
+      <p>
+        A CloudForge Dev outorga ao usuário final uma licença limitada, revogável, gratuita, não exclusiva, intransferível e mundial para baixar, instalar e executar o Aplicativo em seus dispositivos móveis pessoais compatíveis, exclusivamente para fins de leitura bíblica individual, familiar, devocional ou eclesiástica, em conformidade com estes Termos.
+      </p>
+
+      <h3>3.2. Restrições Expressas de Conduta</h3>
+      <p>É terminantemente vedado ao usuário, sob pena de responsabilização civil e criminal:</p>
+      <ul>
+        <li>Descompilar, realizar engenharia reversa, desmontar, modificar, traduzir ou tentar derivar o código-fonte da aplicação ou de seus componentes proprietários;</li>
+        <li>Alugar, arrendar, sublicenciar, comercializar, redistribuir ou explorar economicamente cópias empacotadas do software sem prévia autorização escrita da CloudForge;</li>
+        <li>Utilizar mecanismos automatizados, bots, emuladores fraudulentos ou scripts para burlar, adulterar, bloquear artificialmente ou inflar métricas de cliques e impressões de anúncios publicitários veiculados pela Google AdMob;</li>
+        <li>Inserir conteúdos maliciosos, vírus, trojans, rotinas de corrupção ou utilizar o software para qualquer finalidade ilícita, imoral ou que infrinja os direitos da Desenvolvedora ou de terceiros.</li>
+      </ul>
+
+      <h3>3.3. Atualizações e Descontinuidade</h3>
+      <p>
+        A CloudForge Dev reserva-se o direito soberano de, a qualquer momento e a seu exclusivo critério, lançar atualizações, correções de bugs, melhorias de interface, modificar funcionalidades ou, se assim julgar necessário, descontinuar temporária ou definitivamente o Aplicativo ou suporte técnico, sem que disso resulte qualquer direito a indenização ou compensação financeira a qualquer usuário.
+      </p>
+    </section>
+
+    <!-- ── SEÇÃO: DIREITOS AUTORAIS E TEXTOS BÍBLICOS ── -->
+    <section id="direitos" class="legal-card">
+      <div class="section-header">
+        <div class="section-icon">⚖️</div>
+        <div>
+          <h2 class="section-title">4. Origem dos Textos Sagrados & Propriedade Intelectual</h2>
+          <div class="section-subtitle">Conformidade com a Lei de Direitos Autorais (Lei nº 9.610/1998) e Licenças Abertas</div>
+        </div>
+      </div>
+
+      <p>
+        A CloudForge Dev atua com rigor ético e estrita observância às leis de propriedade intelectual. Todas as traduções e versões das Sagradas Escrituras disponibilizadas no Aplicativo foram selecionadas com respaldo documental para garantir legitimidade e livre utilização:
+      </p>
+
+      <div class="callout callout-info">
+        <strong>1. Versão Bíblia Livre (BLIVRE):</strong>
+        <br>Tradução contemporânea em língua portuguesa baseada nos textos originais hebraicos, aramaicos e gregos. Licenciada expressamente sob a licença pública internacional <strong>Creative Commons Atribuição 3.0 Brasil (CC-BY 3.0)</strong>. É assegurado o direito de reprodução, distribuição e comunicação ao público, inclusive em formato digital e comercial, mantida a devida atribuição ao Projeto Bíblia Livre.
+        <br><em>Referência oficial: <a href="https://github.com/blivre/BibliaLivre" target="_blank" rel="noopener">github.com/blivre/BibliaLivre</a></em>.
+      </div>
+
+      <div class="callout callout-info">
+        <strong>2. Tradução Histórica de João Ferreira de Almeida:</strong>
+        <br>O texto bíblico histórico traduzido pelo missionário João Ferreira de Almeida (edições históricas do século XIX / 1898) encontra-se integralmente em <strong>Domínio Público Universal</strong>, por força do decurso dos prazos legais de proteção patrimonial autoral previstos na legislação brasileira (Lei nº 9.610/1998) e na Convenção de Berna, sendo de uso livre, público e irrestrito.
+      </div>
+
+      <h3>4.1. Propriedade Intelectual do Software</h3>
+      <p>
+        Com exceção dos textos bíblicos que são de domínio público ou licença aberta, todo o código-fonte, arquitetura de software, layouts, interface gráfica, ícones customizados, algoritmos, logotipos e marcas "CloudForge Dev" e "Bíblia Sagrada Digital" são de exclusiva propriedade industrial e intelectual da <strong>CloudForge Dev (Glaycon Oliveira)</strong>, protegidos pela Lei de Direitos Autorais (Lei nº 9.610/1998), Lei de Software (Lei nº 9.609/1998) e Lei da Propriedade Industrial (Lei nº 9.279/1996).
+      </p>
+    </section>
+
+    <!-- ── SEÇÃO: BLINDAGEM E ISENÇÃO DE RESPONSABILIDADE ── -->
+    <section id="blindagem" class="legal-card">
+      <div class="section-header">
+        <div class="section-icon">🛡️</div>
+        <div>
+          <h2 class="section-title">5. Blindagem Jurídica e Limitação Integral de Responsabilidade</h2>
+          <div class="section-subtitle">Exclusão de garantias, limitação patrimonial e assunção de riscos operacionais</div>
+        </div>
+      </div>
+
+      <div class="callout callout-shield">
+        <strong>⚖️ CLÁUSULA DE BLINDAGEM JURÍDICA E ISENÇÃO EXPRESSA:</strong>
+        <br>O USUÁRIO DECLARA EXPRESSAMENTE RECONHECER QUE O APLICATIVO É DISPONIBILIZADO DE FORMA INTEIRAMENTE GRATUITA, SENDO FORNECIDO <strong>"NO ESTADO EM QUE SE ENCONTRA" (<em>AS IS</em>)</strong> E <strong>"CONFORME DISPONÍVEL" (<em>AS AVAILABLE</em>)</strong>, SEM QUALQUER DECLARAÇÃO, CONVÊNIO OU GARANTIA DE QUALQUER NATUREZA, SEJA EXPRESSA, TÁCITA OU LEGAL.
+      </div>
+
+      <h3>5.1. Isenção sobre Danos Diretos ou Indiretos</h3>
+      <p>
+        Na extensão máxima permitida pela legislação aplicável, a <strong>CloudForge Dev</strong>, seus proprietários, desenvolvedores, prepostos e afiliados <strong>NÃO</strong> responderão perante o usuário ou terceiros por quaisquer danos diretos, indiretos, incidentais, especiais, punitivos, morais ou consequenciais, incluindo, sem limitação:
+      </p>
+      <ul>
+        <li><strong>Perda de Dados ou Histórico:</strong> Danos decorrentes de exclusão, falha de integridade ou perda de notas pessoais, versículos favoritados ou progresso de leitura causados por formatação do telefone, limpeza de dados do Android, mau funcionamento do aparelho ou desinstalação voluntária ou involuntária do App;</li>
+        <li><strong>Compatibilidade e Falhas de Hardware:</strong> Incompatibilidades de sintetizadores de voz (TTS) de fabricantes de smartphones terceiros, oscilações no consumo de bateria, incompatibilidades de versões específicas de sistema operacional Android ou falhas físicas de memória/tela do dispositivo;</li>
+        <li><strong>Serviços de Terceiros:</strong> Instabilidades, atrasos, falhas temporárias na veiculação de anúncios pelo Google AdMob ou na entrega de notificações pelo Google Firebase;</li>
+        <li><strong>Decisões Pessoais e Espirituais:</strong> A CloudForge esclarece que as mensagens bíblicas, versículos do dia e reflexões devocionais possuem exclusivamente natureza religiosa, cultural e de inspiração espiritual. O usuário é única e exclusivamente responsável por quaisquer decisões éticas, espirituais, morais, emocionais, patrimoniais ou familiares que venha a tomar com base em suas interpretações das Escrituras.</li>
+      </ul>
+
+      <h3>5.2. Teto Indenizatório Máximo</h3>
+      <p>
+        Fica convencionado que, na hipótese remota de fixação judicial de qualquer responsabilidade patrimonial da Desenvolvedora que não possa ser legalmente afastada por estes Termos, a obrigação de indenizar cumulativa total limitar-se-á, expressamente, ao valor máximo total de <strong>R$ 50,00 (cinquenta reais)</strong> ou ao valor efetivamente pago pelo usuário à Desenvolvedora durante a utilização do App (o qual é nulo/gratuito).
+      </p>
+    </section>
+
+    <!-- ── SEÇÃO: CONTATO E DPO ── -->
+    <section id="contato" class="legal-card">
+      <div class="section-header">
+        <div class="section-icon">✉️</div>
+        <div>
+          <h2 class="section-title">6. Canal de Atendimento, Encarregado (DPO) e Foro</h2>
+          <div class="section-subtitle">Canais oficiais de comunicação, transparência e jurisdição eleita</div>
+        </div>
+      </div>
+
+      <p>
+        Para esclarecimento de dúvidas, solicitações referentes à privacidade de dados ou envio de notificações legais, a CloudForge Dev disponibiliza canais oficiais diretos com a equipe técnica e encarregada:
+      </p>
+
+      <div class="contact-card">
+        <h4 style="color: var(--ink); margin-bottom: 8px; font-weight: 700;">Encarregado pelo Tratamento de Dados Pessoais (DPO):</h4>
+        <p style="margin-bottom: 4px;"><strong>Controlador:</strong> CloudForge Dev (Glaycon Oliveira)</p>
+        <p style="margin-bottom: 4px;"><strong>E-mail Oficial de Privacidade & Suporte:</strong> <a href="mailto:contato@cloudforgedev.com.br" style="color: var(--primary); font-weight: 600;">contato@cloudforgedev.com.br</a></p>
+        <p style="margin-bottom: 4px;"><strong>Sede Técnica:</strong> Betim, Minas Gerais — Brasil</p>
+        <p style="margin-bottom: 0;"><strong>Canal Web Oficial:</strong> <a href="https://cloudforgedev.com.br" target="_blank" style="color: var(--primary);">https://cloudforgedev.com.br</a></p>
+      </div>
+
+      <h3 style="margin-top: 24px;">6.1. Legislação Aplicável e Foro de Eleição</h3>
+      <p>
+        O presente documento é redigido, interpretado e regido exclusivamente de acordo com as leis da República Federativa do Brasil, em especial o Marco Civil da Internet (Lei nº 12.965/2014), a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e o Código Civil Brasileiro.
+      </p>
+      <p>
+        Para dirimir qualquer controvérsia judicial, disputa ou litígio oriundo da interpretação, descumprimento ou vigência destes Termos e Políticas, fica eleito como competente o <strong>Foro da Comarca de Betim, Estado de Minas Gerais</strong>, com renúncia irrevogável a qualquer outro foro, por mais privilegiado que seja ou venha a ser.
+      </p>
+    </section>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">CloudForge Dev</div>
+    <p>© 2026 CloudForge Dev — Todos os direitos reservados.</p>
+    <p style="font-size: 0.8rem; margin-top: 6px;">Aplicativo Bíblia Sagrada Digital • Package ID: com.cloudforge.biblia • Betim, MG, Brasil</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling & active tab highlight
+    const tabLinks = document.querySelectorAll('.tab-btn');
+    const sections = document.querySelectorAll('.legal-card');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        if (pageYOffset >= sectionTop - 120) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      tabLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
